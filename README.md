@@ -25,7 +25,7 @@
 | Project | What it is |
 |---|---|
 | [Dantotsu](https://github.com/MarshMeadow/Dantotsu) | AniList client based on Saikou |
-| [dantotsu-updater](https://github.com/MarshMeadow/dantotsu-updater) | Automatically builds the Dantotsu dev branch |
+| [dantotsu-updater](https://github.com/Nekomo-App/dantotsu-updater) | Automatically builds the Dantotsu dev branch |
 | [Block-Spotify-ADS-DNS-List](https://github.com/MarshMeadow/Block-Spotify-ADS-DNS-List) | DNS blocklist for Spotify ads — 59★ |
 | [Unofficial-Komori-Repo](https://github.com/MarshMeadow/Unofficial-Komori-Repo) | Archive & links for the Komori app |
 | [Resource-Hub](https://github.com/MarshMeadow/Resource-Hub) | All my curated lists, merged |
