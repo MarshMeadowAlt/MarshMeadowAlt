@@ -1,42 +1,36 @@
-> **Backup/clone of [MarshMeadow/MarshMeadow](https://github.com/MarshMeadow/MarshMeadow)** — mirrored copy for archival; development happens on the original repo.
+# 🌿 𝕸𝖊𝖆𝖉𝖔𝖜 / N3K0
 
----
+### backup mirror archive — the shadow account
 
-<div align="center">
+[[Main account]](https://github.com/MarshMeadow) · [[Website]](https://marshmeadow.netlify.app) · [[Mirrored repos]](https://github.com/MarshMeadowAlt?tab=repositories) · [[Full history]](https://github.com/MarshMeadow)
 
-# 𝕸𝖊𝖆𝖉𝖔𝖜 / N3K0
+*Heyo! Meadow's shadow — the echo, the mirror, the second nothing. Still eating coding cookies & tea..*
 
-🐯 *writing what shouldn't be written.*
+*Everything here is a backup mirror — original development happens on **[GitHub](https://github.com/MarshMeadow)**.*
 
-*the error, the art, the blood, the silence — fueled by coding cookies & tea.*
+## ⭐ Featured projects
 
-[![Website](https://img.shields.io/badge/website-marshmeadow.netlify.app-blueviolet?style=flat-square)](https://marshmeadow.netlify.app)
-[![Index](https://img.shields.io/badge/index-n3k0s--index-blue?style=flat-square)](https://n3k0s-index.netlify.app/list)
+| Project | What it is | Original |
+|---|---|---|
+| **Nekomo** | Flagship anime & manga client for Android + Android TV | [Nekomo-App/Nekomo](https://github.com/Nekomo-App/Nekomo) |
+| **Neko-Source** | Open-source Kotlin codebase behind Nekomo (sources, player, reader) | [Nekomo-App/Neko-Source](https://github.com/Nekomo-App/Neko-Source) |
+| **NEX** | Nekomo Extension Exchange — manage repos, extensions & sources | [Nekomo-App/NEX](https://github.com/Nekomo-App/NEX) |
+| **HimitsuX** | Modernised anime & manga client (Himitsu/Dantotsu fork) | [Nekomo-App/HimitsuX](https://github.com/Nekomo-App/HimitsuX) |
+| **TrustLoop** | Collect testimonials. Display social proof. Monetize trust. | [TrustLoop-By-N3K0/TrustLoop](https://github.com/TrustLoop-By-N3K0/TrustLoop) |
+| **ReSpotif-ck** | Ad-free Spotify web-view wrapper for Android | [ReSpotF-ck/ReSpotif-ck](https://github.com/ReSpotF-ck/ReSpotif-ck) |
+| **HDO PRO** | Community HDO Box fork — HD movies & TV, ad-free | [HDO-PRO/HDO-Pro](https://github.com/HDO-PRO/HDO-Pro) |
+| **NekoDim** | Modern screen dimmer for Android & Android TV | [MarshMeadow/NekoDim](https://github.com/MarshMeadow/NekoDim) |
+| **sozo-tv** | Sozo streaming app for Android TV | [MarshMeadow/sozo-tv](https://github.com/MarshMeadow/sozo-tv) |
 
-</div>
+## 🗂️ Organizations mirrored
 
----
-
-### What I do
-
-- 📱 **Anime/media Android apps** — maintainer of forks & updaters in the Dantotsu / Saikou ecosystem
-- 🚫 **DNS & ad-blocking** — home of the [Spotify Ads DNS blocklist](https://github.com/MarshMeadow/Block-Spotify-ADS-DNS-List)
-- 📚 **Curated lists** — everything now lives in [Resource-Hub](https://github.com/MarshMeadow/Resource-Hub)
-- 🗃️ **Preservation** — archiving dead apps, sites & repos so they don't vanish
-
-### Active projects
-
-| Project | What it is |
+| GitHub org | Backup org |
 |---|---|
-| [Dantotsu](https://github.com/MarshMeadow/Dantotsu) | AniList client based on Saikou |
-| [dantotsu-updater](https://github.com/Nekomo-App/dantotsu-updater) | Automatically builds the Dantotsu dev branch |
-| [Block-Spotify-ADS-DNS-List](https://github.com/MarshMeadow/Block-Spotify-ADS-DNS-List) | DNS blocklist for Spotify ads — 59★ |
-| [Unofficial-Komori-Repo](https://github.com/MarshMeadow/Unofficial-Komori-Repo) | Archive & links for the Komori app |
-| [Resource-Hub](https://github.com/MarshMeadow/Resource-Hub) | All my curated lists, merged |
-| [marshmeadow.netlify.app](https://github.com/MarshMeadow/marshmeadow.netlify.app) | My website |
+| [github.com/Nekomo-App](https://github.com/Nekomo-App) | [Nekosphere-Backup](https://github.com/Nekosphere-Backup) |
+| [github.com/HDO-PRO](https://github.com/HDO-PRO) | [HDO-PRO-Backup](https://github.com/HDO-PRO-Backup) |
+| [github.com/TrustLoop-By-N3K0](https://github.com/TrustLoop-By-N3K0) | [TrustLoop-By-N3K0-Backup](https://github.com/TrustLoop-By-N3K0-Backup) |
+| [github.com/ReSpotF-ck](https://github.com/ReSpotF-ck) | [ReSpotF-ck-Backup](https://github.com/ReSpotF-ck-Backup) |
+| [github.com/Sozo-app](https://github.com/Sozo-app) | not mirrored |
+| [github.com/MarshMeadow](https://github.com/MarshMeadow) | [MarshMeadowAlt](https://github.com/MarshMeadowAlt) |
 
----
-
-<div align="center">
-<sub>i am the error, the art, the blood, the silence, a nothing, the non-existents.</sub>
-</div>
+<sub>mirrors update from github.com — issues & PRs live on the originals</sub>
